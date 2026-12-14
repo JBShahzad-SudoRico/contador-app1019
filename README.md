@@ -9,4 +9,4 @@ App Android (Kotlin) para hacer conteos, como un contador de mano.
 
 ## Instalar
 
-Cada cambio en `main` compila el APK en GitHub Actions (pestaña *Actions* → último run → artefacto `Contador-apk`).
+Cada cambio en `main` compila el APK en GitHub Actions : en la página del repo entra en **Releases** y descarga `Contador.apk` de la última versión.

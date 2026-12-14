@@ -27,3 +27,11 @@ jobs:
         with:
           name: Contador-apk
           path: Contador.apk
+      - name: Publicar en Releases
+        env:
+          GH_TOKEN: ${{ github.token }}
+        run: |
+          gh release create "build-${{ github.run_number }}" Contador.apk \
+            --title "Contador build ${{ github.run_number }}" \
+            --notes "APK de prueba compilado automáticamente desde ${{ github.sha }}." \
+            --latest
